@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CryptoTracker</string>
+    <string name="market">Market</string>
+    <string name="search">Search</string>
+    <string name="watchlists">Watchlists</string>
+    <string name="top_100">Top 100</string>
+    <string name="trending">Trending</string>
+    <string name="gainers">Gainers</string>
+    <string name="losers">Losers</string>
+    <string name="retry">Retry</string>
+    <string name="empty_market">No market data cached yet.</string>
+    <string name="empty_search">No coins match these filters.</string>
+    <string name="empty_watchlist">Add coins from Market or Search to build this watchlist.</string>
+    <string name="watchlist_name_hint">New watchlist name</string>
+    <string name="create">Create</string>
+    <string name="add_watchlist">Add to watchlist</string>
+    <string name="add_portfolio">Add to portfolio</string>
+    <string name="about">About</string>
+    <string name="remove">Remove</string>
+    <string name="price_range">Price range</string>
+    <string name="list_view">List</string>
+    <string name="grid_view">Grid</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_rank">Rank</string>
+    <string name="sort_price_high">Price high</string>
+    <string name="sort_change_high">Change high</string>
+    <string name="offline_ready">Offline cache ready</string>
+</resources>

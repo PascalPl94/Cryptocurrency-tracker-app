@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_search.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/xml_backup_rules.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/layout_item_watchlist_coin.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/layout/item_watchlist_coin.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/layout_fragment_search.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_portfolio.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_portfolio.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_bg_coin_card.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/bg_coin_card.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_trending_up.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_trending_up.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/layout_activity_main.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/layout_fragment_market.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/layout/fragment_market.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_delete.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/layout_activity_coin_detail.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/layout/activity_coin_detail.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/menu_main_navigation.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/menu/main_navigation.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/layout_fragment_watchlists.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/layout/fragment_watchlists.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_list.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_list.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/layout_item_state.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/layout/item_state.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/layout_item_coin_card.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/layout/item_coin_card.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_add.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_grid.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_grid.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/layout-sw600dp_activity_main.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/layout-sw600dp/activity_main.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_bg_coin_placeholder.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/bg_coin_placeholder.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/layout_item_header.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/layout/item_header.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_drag_handle.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_drag_handle.xml"
+    },
+    {
+        "merged": "com.example.cryptotracker.app-debug-39:/drawable_ic_star.xml.flat",
+        "source": "com.example.cryptotracker.app-main-41:/drawable/ic_star.xml"
+    }
+]

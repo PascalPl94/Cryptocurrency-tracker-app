@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="default_price_range">
+        <item>0</item>
+        <item>100000</item>
+    </integer-array>
+</resources>

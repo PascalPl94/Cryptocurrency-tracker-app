@@ -1,0 +1,43 @@
+com.example.cryptotracker.app-lifecycle-runtime-release-0 /Users/olipasplast/.gradle/caches/9.0.0/transforms/0838b26945b568317a92158eb4efe9a3/transformed/lifecycle-runtime-release/res
+com.example.cryptotracker.app-appcompat-1.7.0-1 /Users/olipasplast/.gradle/caches/9.0.0/transforms/0cf4ca26869124f4000e88e9b7946d43/transformed/appcompat-1.7.0/res
+com.example.cryptotracker.app-activity-1.9.3-2 /Users/olipasplast/.gradle/caches/9.0.0/transforms/0e5b7f3df868ac71caaa761d16e2da4e/transformed/activity-1.9.3/res
+com.example.cryptotracker.app-lifecycle-livedata-core-ktx-2.8.7-3 /Users/olipasplast/.gradle/caches/9.0.0/transforms/1f76eb64a639a94cf6515d256ef52102/transformed/lifecycle-livedata-core-ktx-2.8.7/res
+com.example.cryptotracker.app-glide-4.16.0-4 /Users/olipasplast/.gradle/caches/9.0.0/transforms/217b522213c1fb1988ef70cf05abcfa5/transformed/glide-4.16.0/res
+com.example.cryptotracker.app-core-ktx-1.15.0-5 /Users/olipasplast/.gradle/caches/9.0.0/transforms/2c9c6f3f70136a28cc90bae6ffa36677/transformed/core-ktx-1.15.0/res
+com.example.cryptotracker.app-material-1.12.0-6 /Users/olipasplast/.gradle/caches/9.0.0/transforms/400ea1283b092ab51580fcb7c36f0fa4/transformed/material-1.12.0/res
+com.example.cryptotracker.app-drawerlayout-1.1.1-7 /Users/olipasplast/.gradle/caches/9.0.0/transforms/42615e42014da8647437dfc1477fdecb/transformed/drawerlayout-1.1.1/res
+com.example.cryptotracker.app-tracing-1.2.0-8 /Users/olipasplast/.gradle/caches/9.0.0/transforms/4994dae8cfaf2d8b5e180337805ed97f/transformed/tracing-1.2.0/res
+com.example.cryptotracker.app-room-runtime-2.6.1-9 /Users/olipasplast/.gradle/caches/9.0.0/transforms/517d32f5d77340a1869f5b3255d7b7cf/transformed/room-runtime-2.6.1/res
+com.example.cryptotracker.app-annotation-experimental-1.4.1-10 /Users/olipasplast/.gradle/caches/9.0.0/transforms/53a20dc659b623cf79f4366e4bd2c31d/transformed/annotation-experimental-1.4.1/res
+com.example.cryptotracker.app-emoji2-views-helper-1.3.0-11 /Users/olipasplast/.gradle/caches/9.0.0/transforms/57773d399b3dac56fba8ab306bd5f3f2/transformed/emoji2-views-helper-1.3.0/res
+com.example.cryptotracker.app-fragment-1.8.5-12 /Users/olipasplast/.gradle/caches/9.0.0/transforms/5e40bd9454adc52f67fadbf2ce77d438/transformed/fragment-1.8.5/res
+com.example.cryptotracker.app-appcompat-resources-1.7.0-13 /Users/olipasplast/.gradle/caches/9.0.0/transforms/6392050c9f0932b9c63799c1fb666fb5/transformed/appcompat-resources-1.7.0/res
+com.example.cryptotracker.app-lifecycle-livedata-2.8.7-14 /Users/olipasplast/.gradle/caches/9.0.0/transforms/63f3eee1cd2b9967b968f15e9fb2b0c8/transformed/lifecycle-livedata-2.8.7/res
+com.example.cryptotracker.app-transition-1.5.0-15 /Users/olipasplast/.gradle/caches/9.0.0/transforms/66ad0b8a38b0c7c29676626245660b48/transformed/transition-1.5.0/res
+com.example.cryptotracker.app-lifecycle-livedata-core-2.8.7-16 /Users/olipasplast/.gradle/caches/9.0.0/transforms/6ab11cc11e7d5a235fc76c9f99ec709c/transformed/lifecycle-livedata-core-2.8.7/res
+com.example.cryptotracker.app-cardview-1.0.0-17 /Users/olipasplast/.gradle/caches/9.0.0/transforms/7b296a60c5ee5507322fcf7267cecd33/transformed/cardview-1.0.0/res
+com.example.cryptotracker.app-core-runtime-2.2.0-18 /Users/olipasplast/.gradle/caches/9.0.0/transforms/7f5ae80ea433a5bde008ab9ee585b875/transformed/core-runtime-2.2.0/res
+com.example.cryptotracker.app-lifecycle-viewmodel-release-19 /Users/olipasplast/.gradle/caches/9.0.0/transforms/81f0a23e175c06b5328509e6aa0335b9/transformed/lifecycle-viewmodel-release/res
+com.example.cryptotracker.app-swiperefreshlayout-1.1.0-20 /Users/olipasplast/.gradle/caches/9.0.0/transforms/95b517ff6e9975052e594bc45a6aa48c/transformed/swiperefreshlayout-1.1.0/res
+com.example.cryptotracker.app-lifecycle-process-2.8.7-21 /Users/olipasplast/.gradle/caches/9.0.0/transforms/9c13726bf16f280f865f684340e640c8/transformed/lifecycle-process-2.8.7/res
+com.example.cryptotracker.app-lifecycle-viewmodel-savedstate-2.8.7-22 /Users/olipasplast/.gradle/caches/9.0.0/transforms/9f2eb020eb9b0a7b7a7d2a654ca4f9f3/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+com.example.cryptotracker.app-emoji2-1.3.0-23 /Users/olipasplast/.gradle/caches/9.0.0/transforms/af38918be1619f055231318f71d730e9/transformed/emoji2-1.3.0/res
+com.example.cryptotracker.app-startup-runtime-1.1.1-24 /Users/olipasplast/.gradle/caches/9.0.0/transforms/b5c361a2b9661eabea513b20e444071f/transformed/startup-runtime-1.1.1/res
+com.example.cryptotracker.app-customview-poolingcontainer-1.0.0-25 /Users/olipasplast/.gradle/caches/9.0.0/transforms/bf4c68c5f3a3be18a245d8a18f596899/transformed/customview-poolingcontainer-1.0.0/res
+com.example.cryptotracker.app-savedstate-1.2.1-26 /Users/olipasplast/.gradle/caches/9.0.0/transforms/c919418f67819fcb661b66b139f029d5/transformed/savedstate-1.2.1/res
+com.example.cryptotracker.app-sqlite-framework-2.4.0-27 /Users/olipasplast/.gradle/caches/9.0.0/transforms/dc0dee18ea271fbe5677e1d712b6bb67/transformed/sqlite-framework-2.4.0/res
+com.example.cryptotracker.app-coordinatorlayout-1.2.0-28 /Users/olipasplast/.gradle/caches/9.0.0/transforms/dfa17cad3327d83e3937181a65863af6/transformed/coordinatorlayout-1.2.0/res
+com.example.cryptotracker.app-recyclerview-1.3.2-29 /Users/olipasplast/.gradle/caches/9.0.0/transforms/e3f8bec6e063ea8be8536e6f2ed73872/transformed/recyclerview-1.3.2/res
+com.example.cryptotracker.app-sqlite-2.4.0-30 /Users/olipasplast/.gradle/caches/9.0.0/transforms/e59a6b47d8a0bbff86da6d7b6fbfc22e/transformed/sqlite-2.4.0/res
+com.example.cryptotracker.app-core-1.15.0-31 /Users/olipasplast/.gradle/caches/9.0.0/transforms/e741aebfe7f61201f5a3b4506cc79ce0/transformed/core-1.15.0/res
+com.example.cryptotracker.app-profileinstaller-1.4.0-32 /Users/olipasplast/.gradle/caches/9.0.0/transforms/ed44fe5f56ed777211e9a8235533d40b/transformed/profileinstaller-1.4.0/res
+com.example.cryptotracker.app-viewpager2-1.1.0-beta02-33 /Users/olipasplast/.gradle/caches/9.0.0/transforms/f3ba28cbc8fdc677d26bba044eb25ca9/transformed/viewpager2-1.1.0-beta02/res
+com.example.cryptotracker.app-constraintlayout-2.2.0-34 /Users/olipasplast/.gradle/caches/9.0.0/transforms/ff63857604166b5ed6e309ed39281462/transformed/constraintlayout-2.2.0/res
+com.example.cryptotracker.app-pngs-35 /Users/olipasplast/Documents/Mobile application/app/build/generated/res/pngs/debug
+com.example.cryptotracker.app-resValues-36 /Users/olipasplast/Documents/Mobile application/app/build/generated/res/resValues/debug
+com.example.cryptotracker.app-updated_navigation_xml-37 /Users/olipasplast/Documents/Mobile application/app/build/generated/updated_navigation_xml/debug
+com.example.cryptotracker.app-packageDebugResources-38 /Users/olipasplast/Documents/Mobile application/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.cryptotracker.app-packageDebugResources-39 /Users/olipasplast/Documents/Mobile application/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.cryptotracker.app-debug-40 /Users/olipasplast/Documents/Mobile application/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.cryptotracker.app-debug-41 /Users/olipasplast/Documents/Mobile application/app/src/debug/res
+com.example.cryptotracker.app-main-42 /Users/olipasplast/Documents/Mobile application/app/src/main/res

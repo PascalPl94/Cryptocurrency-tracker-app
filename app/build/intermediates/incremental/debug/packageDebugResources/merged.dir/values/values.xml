@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="default_price_range">
+        <item>0</item>
+        <item>100000</item>
+    </integer-array>
+    <color name="gain">#0B7F50</color>
+    <color name="launcher_background">#102A27</color>
+    <color name="launcher_foreground">#D8FFF3</color>
+    <color name="loss">#B3261E</color>
+    <color name="seed">#156C5B</color>
+    <color name="sparkline_neutral">#5D6C73</color>
+    <dimen name="card_spacing">10dp</dimen>
+    <dimen name="coin_icon">42dp</dimen>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="sparkline_height">44dp</dimen>
+    <integer name="market_grid_span">1</integer>
+    <string name="about">About</string>
+    <string name="add_portfolio">Add to portfolio</string>
+    <string name="add_watchlist">Add to watchlist</string>
+    <string name="app_name">CryptoTracker</string>
+    <string name="create">Create</string>
+    <string name="empty_market">No market data cached yet.</string>
+    <string name="empty_search">No coins match these filters.</string>
+    <string name="empty_watchlist">Add coins from Market or Search to build this watchlist.</string>
+    <string name="gainers">Gainers</string>
+    <string name="grid_view">Grid</string>
+    <string name="list_view">List</string>
+    <string name="losers">Losers</string>
+    <string name="market">Market</string>
+    <string name="offline_ready">Offline cache ready</string>
+    <string name="price_range">Price range</string>
+    <string name="remove">Remove</string>
+    <string name="retry">Retry</string>
+    <string name="search">Search</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_change_high">Change high</string>
+    <string name="sort_price_high">Price high</string>
+    <string name="sort_rank">Rank</string>
+    <string name="top_100">Top 100</string>
+    <string name="trending">Trending</string>
+    <string name="watchlist_name_hint">New watchlist name</string>
+    <string name="watchlists">Watchlists</string>
+    <style name="Text.CryptoTracker" parent=""/>
+    <style name="Text.CryptoTracker.Stat">
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:background">@drawable/bg_coin_card</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="Theme.CryptoTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/seed</item>
+        <item name="colorSecondary">#5B645F</item>
+        <item name="colorTertiary">#6E5D00</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+        <item name="materialButtonStyle">@style/Widget.CryptoTracker.Button</item>
+        <item name="chipStyle">@style/Widget.CryptoTracker.Chip</item>
+    </style>
+    <style name="Widget.CryptoTracker.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">8dp</item>
+    </style>
+    <style name="Widget.CryptoTracker.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipMinHeight">40dp</item>
+    </style>
+</resources>

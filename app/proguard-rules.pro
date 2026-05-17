@@ -1,0 +1,2 @@
+-keep class com.example.cryptotracker.data.model.** { *; }
+-keepattributes Signature

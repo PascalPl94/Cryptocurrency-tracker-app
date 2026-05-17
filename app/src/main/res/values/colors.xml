@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed">#156C5B</color>
+    <color name="gain">#0B7F50</color>
+    <color name="loss">#B3261E</color>
+    <color name="sparkline_neutral">#5D6C73</color>
+    <color name="launcher_background">#102A27</color>
+    <color name="launcher_foreground">#D8FFF3</color>
+</resources>
